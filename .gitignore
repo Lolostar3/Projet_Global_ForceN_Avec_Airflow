@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+airflow.db
+logs/
+venv/
+.env/
+

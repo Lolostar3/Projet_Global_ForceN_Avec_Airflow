@@ -1,0 +1,105 @@
+id_matiere,nom_matiere,credit,semestre ,matricule_prof
+1,Droit137,1,4.0,1
+2,Droit28,2,4.0,2
+3,Anglais91,3,4.0,3
+4,Intélligence Artificielle47,4,3.0,4
+4,,,,
+5,Droit78,5,4.0,5
+6,Droit44,6,2.0,6
+7,Intélligence Artificielle60,7,5.0,7
+8,Statistique26,8,3.0,8
+9,Statistique18,9,6.0,9
+1o,Programmation172,10,2.0,10
+11,Droit106,11,1.0,1
+12,Droit195,12,4.0,2
+13,Anglais160,13,1.0,3
+14,Intélligence Artificielle167,14,2.0,4
+15,Droit64,15,4.0,5
+16,Droit103,16,4.0,6
+17,Intélligence Artificielle99,17,6.0,7
+18,Statistique144,18,6.0,8
+19,Statistique31,19,1.0,9
+20,Programmation143,2O,4.0,10
+21,Droit19,21,6.0,1
+22,Droit89,22,2.0,2
+23,Anglais53,23,3.0,3
+24,Intélligence Artificielle79,24,5.0,4
+25,Droit107,25,5.0,5
+26,Droit122,26,5.0,6
+27,Intélligence Artificielle82,27,5.0,7
+28,Statistique133,28,4.0,8
+29,Statistique26,29,2.0,9
+,,,,
+30,Programmation181,30,2.0,10
+31,Droit151,31,1.0,1
+32,Droit83,32,4.0,2
+32,Droit83,32,4.0,2
+33,Anglais180,33,2.0,3
+34,Intélligence Artificielle154,34,3.0,4
+35,Droit157,35,5.0,5
+36,Droit42,36,1.0,6
+37,Intélligence Artificielle2,37,4.0,7
+38,Statistique186,38,4.0,8
+39,Statistique194,39,3.0,9
+40,Programmation100,40,2.0,1O
+41,Droit2,41,3.0,1
+42,Droit16,42,2.0,2
+43,Anglais141,43,3.0,3
+44,Intélligence Artificielle34,44,1.0,4
+45,Droit30,45,1.0,5
+46,Droit59,46,5.0,6
+47,Intélligence Artificielle46,47,1.0,7
+47,Intélligence Artificielle46,47,1.0,7
+48,Statistique47,48,4.0,8
+49,Statistique112,49,6.0,9
+50,Programmation5,50,3.0,10
+51,Droit142,51,3.0,1
+52,Droit198,52,3.0,2
+53,Anglais143,53,3.0,3
+54,Intélligence Artificielle144,54,5.0,4
+55,Droit30,55,2.0,5
+56,Droit64,56,2.0,6
+57,Intélligence Artificielle38,57,4.0,7
+58,Statistique166,58,3.0,8
+59,Statistique152,59,3.0,9
+60,Programmation119,60,3.0,10
+61,Droit7,61,1.0,1
+62,Droit85,62,2.0,2
+63,Anglais5,63,6.0,3
+64,Intélligence Artificielle48,64,3.0,4
+65,Droit120,65,3.0,5
+66,Droit160,66,5.0,6
+67,Intélligence Artificielle180,67,3.0,7
+68,Statistique45,68,2.0,8
+69,Statistique154,69,6.0,9
+70,Programmation187,70,1.0,10
+71,Droit79,71,4.0,1
+72,Droit175,72,5.0,2
+73,Anglais21,73,6.0,3
+74,Intélligence Artificielle162,74,2.0,4
+75,Droit25,75,5.0,5
+76,Droit162,76,3.0,6
+77,Intélligence Artificielle69,77,5.0,7
+78,Statistique87,78,5.0,8
+79,Statistique19,79,6.0,9
+80,Programmation23,80,5.0,10
+81,Droit168,81,2.0,1
+82,Droit171,82,3.0,2
+83,Anglais70,83,2.0,3
+84,Intélligence Artificielle18,84,5.0,4
+85,Droit133,85,2.0,5
+86,Droit7,86,2.0,6
+87,Intélligence Artificielle144,87,1.0,7
+88,Statistique16,88,2.0,8
+89,Statistique103,89,4.0,9
+90,Programmation132,90,5.0,10
+91,Droit82,91,1.0,1
+92,Droit94,92,5.0,2
+93,Anglais141,93,4.0,3
+94,Intélligence Artificielle19,94,3.0,4
+95,Droit137,95,4.0,5
+96,Droit18,96,6.0,6
+97,Intélligence Artificielle67,97,4.0,7
+98,Statistique158,98,6.0,8
+99,Statistique34,99,5.0,9
+100,Programmation86,100,5.0,10

@@ -1,0 +1,105 @@
+matricule_etu ,nom,prenom,email,adresse,telephone
+1,Fley,Andrée,gfley0@sohu.com,2472 Blackbird Drive,(416) 5432592
+2,Tissell,Lyséa,jtissell1@businessweek.com,17 Eliot Plaza,(361) 9578263
+3,Maulin,Magdalène,dmaulin2@infoseek.co.jp,5832 Maple Wood Terrace,(874) 2556604
+004,Narey,Réjane,mnarey3@shutterfly.com,6 Helena Way,
+5,Bedenham,Irène,nbedenham4@techcrunch.com,4 Katie Drive,(980) 4614591
+6,McLise,Pélagie,emclise5@washingtonpost.com,92 Orin Point,(673) 7675097
+7,MacAdie,Lèi,tmacadie6@java.com,66198 Pleasure Pass,(470) 1324688
+#8,Wollard,Maéna,,590 Susan Hill,(305) 8356776
+9,Bachman,Loïc,sbachman8@vinaora.com,40069 Straubel Crossing,(825) 8688102
+10,Bosward,Illustrée,kbosward9@hibu.com,,(510) 3893894
+11,Hansom,Jú,thansoma@japanpost.jp,9647 Erie Street,(735) 3853853
+12,Calderon,Yú,fcalderonb@ow.ly,4 Jackson Lane,(463) 8385946
+13,Le Noir,Léone,clenoirc@etsy.com,364 Village Center,(196) 5136652
+14,Gianullo,Cunégonde,bgianullod@biglobe.ne.jp,860 Butternut Park,(344) 7046342
+15,Soots,Stéphanie,csootse@smh.com.au,03200 Pearson Circle,(414) 5996811
+16,Immins,Danièle,nimminsf@google.co.jp,,(895) 8024110
+17,Souster,Nuó,gsousterg@hp.com,2536 Forest Dale Center,(449) 2310323
+18,Momford,Andrée,hmomfordh@hhs.gov,37 Sage Point,(416) 6785390
+19,Unthank,Anaëlle,runthanki@biblegateway.com,59 Coolidge Alley,(123) 2114143
+20,Kennler,Angélique,hkennlerj@dot.gov,,(804) 5780034
+21,Crosdill,Gwenaëlle,rcrosdillk@utexas.edu,7928 Reinke Way,(788) 9629255
+22,MacHostie,Méng,nmachostiel@csmonitor.com,727 Riverside Drive,(294) 4883753
+23,Bugdale,Aí,tbugdalem@csmonitor.com,26626 West Street,(332) 2516044
+24,Bohlsen,Josée,cbohlsenn@uiuc.edu,5 Claremont Plaza,(424) 7209136
+25,Evens,Magdalène,mevenso@businessinsider.com,4 Northwestern Drive,(109) 5254016
+26,Kondrachenko,Kù,rkondrachenkop@cnn.com,9109 Dennis Terrace,(930) 9946478
+27,Kettow,Táng,tkettowq@disqus.com,136 Coolidge Alley,(726) 7462618
+28,McGuffie,Inès,rmcguffier@ucoz.ru,7202 Schiller Trail,(522) 1308466
+29,Boich,Médiamass,cboichs@t-online.de,8 Loomis Avenue,(170) 9811709
+30,Greenhalf,Audréanne,egreenhalft@walmart.com,78298 Jenna Parkway,(608) 9573911
+31,Rymill,Maï,lrymillu@nbcnews.com,69 Rusk Junction,(789) 1865102
+32,Gypps,Illustrée,,09279 Nobel Drive,(336) 6139273
+33,Norridge,Mélanie,fnorridgew@shinystat.com,7684 Buell Pass,(989) 2014933
+34,Georgievski,Médiamass,,06921 Columbus Lane,(547) 7542300
+35,Aspling,Håkan,dasplingy@amazon.com,74 Eastlawn Court,(639) 1249545
+36,Deneve,Bénédicte,tdenevez@pen.io,6 Norway Maple Terrace,(310) 6296898
+35,Aspling,Håkan,dasplingy@amazon.com,74 Eastlawn Court,(639) 1249545
+36,Deneve,Bénédicte,tdenevez@pen.io,6 Norway Maple Terrace,(310) 6296898
+37,Leinster,Crééz,jleinster10@icio.us,4583 Transport Lane,(471) 4168679
+38,Baron,Mégane,nbaron11@ucsd.edu,51240 Village Lane,(904) 6830867
+39,Fritche,Maéna,nfritche12@amazon.co.uk,2392 Twin Pines Point,(635) 9139423
+40,Chown,Yú,,42 Laurel Court,(405) 3044028
+41,Glazyer,Simplifiés,wglazyer14@addthis.com,,(836) 1969024
+42,Bonevant,Adélaïde,nbonevant15@weebly.com,5469 Heath Crossing,(580) 6211837
+43,Hobson,Annotés,chobson16@github.io,,(748) 1019808
+44,Biers,Valérie,ebiers17@apple.com,22833 New Castle Point,(248) 8934818
+45,Mulqueen,Jú,amulqueen18@cdc.gov,12906 Huxley Junction,(937) 4463269
+46,Brosnan,Tú,,44688 Nancy Place,(123) 3895305
+47,Koschek,Mà,gkoschek1a@storify.com,828 Westport Terrace,(441) 1429902
+48,Penvarne,Aurélie,epenvarne1b@ted.com,91962 Emmet Center,(612) 1507924
+49,Drillingcourt,Adélaïde,kdrillingcourt1c@purevolume.com,200 Transport Avenue,(299) 3980541
+50,Jamson,Naéva,ijamson1d@squidoo.com,8681 West Hill,(409) 3220110
+51,Kingsnorth,Torbjörn,ckingsnorth1e@google.nl,97627 Helena Parkway,
+52,Wiffield,Méryl,jwiffield1f@ihg.com,325 Warbler Lane,(205) 3044192
+53,MacKilroe,Dà,amackilroe1g@bloglines.com,55455 Warbler Road,(890) 5219131
+54,Dakhno,Maïté,idakhno1h@zimbio.com,6 Surrey Point,(395) 4129597
+55,Beswell,Marie-ève,,09 8th Terrace,(574) 9080016
+56,Surgison,Daphnée,asurgison1j@businessinsider.com,8982 Surrey Pass,(601) 3106704
+57,Block,Lauréna,ablock1k@economist.com,78 Victoria Park,
+58,Lymbourne,Gérald,jlymbourne1l@whitehouse.gov,168 Browning Hill,(480) 2403066
+59,Winsper,Gaëlle,swinsper1m@forbes.com,5 Talmadge Road,(256) 3653868
+60,Canedo,Médiamass,lcanedo1n@ebay.co.uk,96 Arizona Circle,(825) 1244653
+61,Jenny,Aí,cjenny1o@netvibes.com,3357 Dapin Terrace,(437) 4980776
+62,Poynor,Maï,gpoynor1p@ycombinator.com,7346 Boyd Lane,(901) 3512719
+63,Boosey,Océane,oboosey1q@wikia.com,00 Artisan Alley,(513) 6113221
+64,Rodger,Thérèsa,frodger1r@army.mil,19297 Hanover Trail,(924) 1280929
+65,Oxbrough,Marie-thérèse,soxbrough1s@wordpress.org,97894 Hudson Road,(244) 8487822
+66,Tailby,Laurélie,ktailby1t@cisco.com,643 Riverside Way,(643) 8163513
+67,Self,Maéna,aself1u@reference.com,773 Mosinee Park,
+68,Burdge,Véronique,wburdge1v@about.me,0 Tennyson Pass,(207) 4155760
+69,Phillp,Liè,sphillp1w@adobe.com,6086 Bunker Hill Place,(392) 4435916
+70,Gernier,Irène,,47 Crest Line Point,(619) 6243231
+71,Esmonde,Håkan,cesmonde1y@scribd.com,12 Warbler Crossing,
+72,Chater,Adélaïde,bchater1z@hugedomains.com,80980 Mandrake Hill,
+73,Deave,Maï,,71 Mayer Junction,(691) 4533255
+74,D'Aguanno,Léandre,bdaguanno21@nature.com,41 Waywood Junction,(453) 1843087
+75,Cometto,Örjan,jcometto22@github.io,668 Schmedeman Hill,(170) 7471968
+76,Jakubovics,Andréanne,cjakubovics23@statcounter.com,8 Oak Valley Alley,(484) 9687354
+77,Climance,Sélène,kclimance24@google.com,1 Bayside Circle,(901) 2672950
+77,Climance,Sélène,kclimance24@google.com,1 Bayside Circle,(901) 2672950
+78,Sonschein,Bécassine,esonschein25@com.com,061 Schurz Trail,(590) 2563257
+79,Dobney,Måns,ndobney26@com.com,3871 Loftsgordon Circle,(844) 1636837
+80,Peatt,Eugénie,bpeatt27@va.gov,20269 Magdeline Drive,(368) 2102874
+81,Brood,Andréa,gbrood28@photobucket.com,1 Union Court,(503) 9316041
+82,Atto,Chloé,latto29@skyrock.com,16561 Jenna Terrace,(674) 1386395
+83,Bew,Estève,dbew2a@ucoz.com,7 Aberg Drive,(883) 6754862
+84,Lambertz,Ruò,elambertz2b@about.me,655 Sugar Court,(614) 2777840
+85,Fisk,Ráo,tfisk2c@answers.com,6 Chinook Pass,(522) 3338700
+86,Ghidoli,Maéna,dghidoli2d@hugedomains.com,5553 Main Place,(103) 1639293
+87,Coan,Estève,,8 Gateway Crossing,(934) 7872187
+88,Tschersich,Adélaïde,ktschersich2f@latimes.com,2 Hoard Center,(660) 9014653
+89,Lawty,Torbjörn,clawty2g@ow.ly,2082 Kensington Point,(851) 2216382
+90,Greatbanks,Pélagie,rgreatbanks2h@comcast.net,294 Fordem Place,(553) 2380805
+91,Gatecliffe,Yóu,,2639 Manitowish Point,
+92,Grube,Salomé,mgrube2j@chronoengine.com,18 Florence Trail,(716) 5132941
+93,Baine,Rébecca,kbaine2k@jugem.jp,26 Pepper Wood Center,(482) 4040122
+94,Pottage,Edmée,bpottage2l@state.tx.us,46 Hansons Junction,(298) 5865385
+,,,,,
+95,Steers,Chloé,rsteers2m@usda.gov,79678 Florence Center,(133) 6170542
+96,Roubert,Intéressant,,257 Michigan Trail,(149) 5910861
+97,Bowshire,Anaëlle,gbowshire2o@vinaora.com,1 Surrey Lane,(962) 2294866
+98,Sinkin,Anaëlle,nsinkin2p@wikia.com,75 Porter Court,(943) 8762444
+99,Cozens,Lucrèce,,2 Columbus Plaza,(205) 7285347
+100,Kelcey,Hélène,nkelcey2r@vinaora.com,70 Oriole Avenue,(387) 2416249
